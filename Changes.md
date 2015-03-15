@@ -7,8 +7,8 @@ This page describes the changes between plugin releases. See the SVN change log 
 
 0.2.104 2012-05-17
   * Move all Edit actions to a sublevel "Misc" to not pollute the menu
-  * Add action GpsCorrection from GpsCorrection plugin (that will be depreciated). See [Correct GPS](MiscPlugin#Correct_GPS.md)
-  * Add GUI for action previously only possible to activate from Preferences: [Set Manual Calculation on Activities](MiscPlugin#Set_Manual_Calculation_on_Activities.md)
+  * Add action GpsCorrection from GpsCorrection plugin (that will be depreciated). See [Correct GPS](MiscPlugin#correct-gps)
+  * Add GUI for action previously only possible to activate from Preferences: [Set Manual Calculation on Activities](MiscPlugin#set-manual-calculation-on-activities)
 
 0.2.88 2012-02-15
   * Add action "Prepare for ActivitiesViewer" to show active pace in the Android App overview.

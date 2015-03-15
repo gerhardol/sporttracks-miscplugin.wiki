@@ -9,7 +9,7 @@ Download from SportTracks plugin pages: [MiscPlugin](http://www.zonefivesoftware
 [GpsCorrection](http://www.zonefivesoftware.com/SportTracks/Plugins/plugin_detail.php?id=67)
 
 Related is the retired plugin:
-User's Guide: [iBikeFixer](iBikeFixer.md)
+User's Guide: [iBikeFixer](iBikeFixer)
 [iBikeFixer](http://www.zonefivesoftware.com/SportTracks/Plugins/plugin_detail.php?id=69)
 
 Related plugin _not_ included here:
