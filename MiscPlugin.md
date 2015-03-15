@@ -120,7 +120,7 @@ Drops the points where the device has noted a negative distance.<br>
 <br>
 This action was previously included in the separate GpsCorrection plugin. The functionality is a fix, just to test, hoping to trigger a discussion of what can be done. This action was written as a simple test what could be done. An enhancement is to possibly drop more points where ST and Garmin has larger differences. A better long term solution is to reorder the GPS route somehow where you have the knowledge of the type of activity. (Some commercial map programs supposedly can do this.)<br>
 <br>
-To compare the device distance track to the GPS distance track, see <a href='http://code.google.com/p/trails/wiki/Tutorials#GPS_point_to_device_distance_difference'>Trails Plugin</a>.<br>
+To compare the device distance track to the GPS distance track, see <a href='/gerhardol/trails/wiki/Tutorials#gps-point-to-device-distance-difference'>Trails Plugin</a>.<br>
 <br>
 <h2>Acknowledgements</h2>
 French translation by Meven<br>
@@ -129,4 +129,4 @@ Dutch translation by sdessein<br>
 <br>
 <h2>Change Log</h2>
 See Changes<br>
-More details about changes in the SVN log.
+More details about changes in the change log.

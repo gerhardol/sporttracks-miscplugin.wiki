@@ -27,4 +27,4 @@ French translation by Meven<br>
 <br>Dutch translation by sdessein<br>
 <br>
 <h2>Change Log</h2>
-Most info about releases is in the SVN log. Old history: <a href='http://hem.bredband.net/gerhardnospam/index_ibikefixer.htm'>http://hem.bredband.net/gerhardnospam/index_ibikefixer.htm</a>
+Most info about releases is in the change log.

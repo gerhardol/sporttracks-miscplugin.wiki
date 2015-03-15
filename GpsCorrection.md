@@ -11,7 +11,7 @@ See download tab for latest release.
 # Details #
 
 Localization: English, svenska, français, español and Nederlands
-If you want to translate the plugin to another language, use the language file http://code.google.com/p/sporttracks-miscplugin/source/browse/trunk/SportTracksPluginResources.xls (I only have OpenOffice, save in Excel 2000 format.) PM me where to get the file or your email address. A few of the strings are not used yet...
+If you want to translate the plugin to another language, see [Developers Guide](DevelopersGuide).
 
 The Garmin devices have access to information about accuracy. In some situations the device can determine that some points are incorrect and decreases the Distance. Garmin is better at finding stops with no moving. This plugin will use the Distance information to drop bad points.
 
@@ -45,5 +45,4 @@ French translation by Meven<br>
 <br>
 <h2>ChangeLog</h2>
 
-Most info about releases is in the SVN log.<br>
-Old history: <a href='http://hem.bredband.net/gerhardnospam/index_gpscorrection.htm'>http://hem.bredband.net/gerhardnospam/index_gpscorrection.htm</a>
+Most info about releases is in the change log.<br>

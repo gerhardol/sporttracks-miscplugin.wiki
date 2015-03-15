@@ -1,4 +1,4 @@
-This page describes the changes between plugin releases. See the SVN change log for details.
+This page describes the changes between plugin releases. See the change log for details.
 
 ### Changes ###
 
